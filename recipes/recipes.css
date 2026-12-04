@@ -26,6 +26,7 @@ figure img { width: 100%; aspect-ratio: 4/3; height: auto; object-fit: cover; ob
 figcaption { font-size: .82rem; color: var(--muted); margin-top: .25rem; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1rem; }
 .button { display: inline-block; padding: .65rem 1rem; background: var(--green); color: white; border-radius: .25rem; font-weight: 650; }
+button.button { border: 0; cursor: pointer; font-family: inherit; font-size: inherit; line-height: inherit; }
 .section { border-top: 1px solid var(--rule); margin-top: 2rem; padding-top: 1.6rem; }
 .recipe-body, .shopping { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem clamp(1.4rem, 5vw, 3rem); }
 .recipe-body ul, .recipe-body ol, .shopping ul { margin: 0; padding-left: 1.25rem; }
@@ -42,6 +43,7 @@ footer { border-top: 1px solid var(--rule); padding: 1rem 0 1.5rem; }
 @media (max-width: 390px) { .shopping { grid-template-columns: 1fr; } }
 @media print {
   header, footer, figure, .actions, .download { display: none; }
+  .grocery-page .plan-overview { display: none; }
   main { width: 100%; padding: 0; }
   body { background: white; color: black; font-size: 10pt; }
   h1 { font-size: 25pt; }
